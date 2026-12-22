@@ -8,7 +8,6 @@ function Categories({ filterByCategory }) {
     <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-20">
       <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
         <div>
-          filterByCategory
           <span className="font-bold text-restaurant-600">قائمتنا</span>
           <h2 className="mt-2 text-3xl font-extrabold text-slate-900 sm:text-4xl">
             اختر ما يناسب ذوقك
