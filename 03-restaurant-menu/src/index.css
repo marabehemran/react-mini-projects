@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  /* Font */
+  --font-tajawal: "Tajawal", sans-serif;
+
+  /* Colors */
+  --color-restaurant-50: #fff8f2;
+  --color-restaurant-100: #ffeddc;
+  --color-restaurant-200: #ffd8b8;
+  --color-restaurant-300: #ffba7f;
+  --color-restaurant-400: #f79245;
+  --color-restaurant-500: #e87428;
+  --color-restaurant-600: #c9571c;
+  --color-restaurant-700: #9f4019;
+  --color-restaurant-800: #81351b;
+  --color-restaurant-900: #6a2e19;
+
+  --color-ink: #172027;
+
+  /* Shadow */
+  --shadow-card: 0 18px 50px rgba(23, 32, 39, 0.08);
+}
